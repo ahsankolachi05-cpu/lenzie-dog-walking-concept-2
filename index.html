@@ -198,7 +198,7 @@
         content:"";position:absolute;inset:0;transform:translate(22px,22px);
         border:1.5px solid var(--tan);z-index:0;
       }
-      .about-media img{position:relative;z-index:1;width:100%;height:100%;max-height:560px;object-fit:cover}
+      .about-media img{position:relative;z-index:1;width:100%;height:100%;max-height:560px;object-fit:cover;object-position:center 15%}
       .about-media figcaption{
         position:relative;z-index:1;margin-top:34px;font-family:var(--serif);font-style:italic;
         color:var(--muted);font-size:.98rem;
@@ -262,6 +262,7 @@
       .g button{all:unset;display:block;width:100%;cursor:zoom-in}
       .g button:focus-visible{outline:2px solid var(--tan);outline-offset:3px}
       .g img{width:100%;height:100%;object-fit:cover;transition:transform .8s cubic-bezier(.22,.8,.3,1)}
+      .g2 img{object-position:center 15%}
       .g .imgbox{overflow:hidden}
       .g:hover img{transform:scale(1.05)}
       .g figcaption{
@@ -353,7 +354,7 @@
       footer{background:var(--forest-ink);color:rgba(250,245,235,.85)}
       .foot-row{
         display:flex;align-items:center;justify-content:space-between;gap:14px 28px;flex-wrap:wrap;
-        padding:22px 0 calc(22px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
+        padding:22px clamp(20px,4.5vw,56px) calc(22px + max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px)));
         font-size:.82rem;
       }
       .foot-row .fbrand{font-family:var(--serif);font-weight:600;font-size:1.05rem;color:var(--cream);white-space:nowrap}
@@ -369,7 +370,7 @@
         .burger{display:flex}
         .hero-grid{grid-template-columns:1fr;min-height:0}
         .hero-copy{padding:52px clamp(20px,5vw,40px) 44px}
-        .hero-media{min-height:56vh}
+        .hero-media{min-height:43vh}
         .hero-side{display:none}
         .about-grid,.areas-grid,.contact-grid{grid-template-columns:1fr}
         .areas-media{position:static}
@@ -395,6 +396,11 @@
         .g1,.g2,.g3,.g4,.g5{grid-column:1/13;margin-top:0}
         .g .imgbox{aspect-ratio:4/3 !important}
         .foot-row{justify-content:flex-start}
+        .why-grid{grid-template-columns:1fr}
+        .why-item{grid-column:span 1 !important}
+        .why-item:nth-child(5){grid-column:span 1 !important}
+        form.enquiry .btn{white-space:nowrap;font-size:.76rem;letter-spacing:.1em;padding:15px 16px}
+        form.enquiry .btn svg{width:14px;height:14px}
       }
     </style>
   </head>
